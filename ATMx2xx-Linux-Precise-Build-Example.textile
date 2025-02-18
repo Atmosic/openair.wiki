@@ -26,4 +26,4 @@ west build -p -s ${APP} -b ${BOARD} -d build/${BOARD}/${APP} -- -DCONFIG_BOOTLOA
 west flash --build-dir build/${BOARD}/${MCUBOOT} --device=${DEVICE_ID} --verify --noreset
 
 **Flashing the Application:**
-west flash --build-dir build/${BOARD}/${APP} --device=${DEVICE_ID} --verify![image](https://github.com/user-attachments/assets/42ac7987-8284-489f-bc28-22b348686cbc)
+west flash --build-dir build/${BOARD}/${APP} --device=${DEVICE_ID} --verify
