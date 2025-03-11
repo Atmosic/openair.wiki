@@ -1,3 +1,5 @@
+**Updated Date:** Feb. 18, 2025
+
 **Objective:** To provide precise simple build/load instructions in a Linux (Bash) variable environment using the "peripheral" application
 
 **Wireless SoC:** ATMx2xx
